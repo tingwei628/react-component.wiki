@@ -7,6 +7,8 @@ See the right-hand side content!
 
 >cache node_modules which can improve the building speed
 
+>This is just a sketch of template, not correct !
+
 ```
 language node_js
 node_js:
