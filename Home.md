@@ -5,6 +5,8 @@ See the right-hand side content!
 
 ## travis.yml template
 
+>cache node_modules which can improve the building speed
+
 ```
 language node_js
 node_js:
