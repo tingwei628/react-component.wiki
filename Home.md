@@ -6,6 +6,9 @@ See the right-hand side content!
 ## travis.yml template
 
 ```
+language node_js
+node_js:
+  - "4"
 cache:
   directories:
     - $HOME/.cache/npm
