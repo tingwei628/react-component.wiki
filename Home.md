@@ -2,3 +2,22 @@ See the right-hand side content!
 
 ## Questions
 - [ESlint plugin react problem](https://github.com/yannickcr/eslint-plugin-react/issues/447)
+
+## travis.yml template
+
+```
+cache:
+  directories:
+    - $HOME/.cache/npm
+    - node_modules
+
+before_install:
+  -
+install:
+  - npm install coverage --ignore-installed
+  - npm install
+
+script:
+  - coverage run manage.js test
+
+```
