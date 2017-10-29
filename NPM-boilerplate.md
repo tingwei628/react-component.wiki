@@ -1,1 +1,0 @@
-https://github.com/Albert-Gao/modern-es6-npm-boilerplate
