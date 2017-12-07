@@ -32,7 +32,7 @@ const App = React.createClass({
     return (
       <div>
         // use render function to pass component!
-        <M render={({ x, y }) => (
+        <M render={({ x }) => (
           <h1>The mouse position is ({x})</h1>
         )}/>
       </div>
