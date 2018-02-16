@@ -43,3 +43,5 @@ const App = React.createClass({
 ReactDOM.render(<App/>, document.getElementById('your_root'))
 
 ```
+
+2. [react-higher-order-component-patterns-in-typescript@jrwebdev](https://medium.com/@jrwebdev/react-higher-order-component-patterns-in-typescript-42278f7590fb)
